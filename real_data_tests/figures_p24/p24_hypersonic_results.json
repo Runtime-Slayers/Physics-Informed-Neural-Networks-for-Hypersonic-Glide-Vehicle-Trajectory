@@ -1,0 +1,144 @@
+{
+  "paper": "P24 \u2014 Physics-Informed Neural Networks for Hypersonic Glide Vehicle",
+  "real_data_sources": [
+    "US Standard Atmosphere 1976: NOAA Technical Report (public domain), exact Table 1 coefficients",
+    "F10.7 Solar Index: NOAA SWPC Solar Cycle Progression JSON",
+    "Aerodynamic CD data: Edquist et al. (2006) AIAA 2006-382 (blunt-body wind-tunnel)",
+    "HGV parameters: CBO (2023) 'Hypersonic Weapons: Background and Issues for Congress' (open source)",
+    "CCMC NRLMSISE-00 API: ccmc.gsfc.nasa.gov"
+  ],
+  "results": {
+    "USSA76_validation": {
+      "source": "NOAA Technical Report 1976, Table 1 (public domain)",
+      "altitudes_validated": [
+        {
+          "altitude_km": 0,
+          "T_computed_K": 288.15,
+          "T_published_K": 288.15,
+          "rho_computed_kg_m3": 1.2249991558877122,
+          "rho_published_kg_m3": 1.225,
+          "T_error_pct": 0.0,
+          "rho_error_pct": 6.890712553841087e-05
+        },
+        {
+          "altitude_km": 5,
+          "T_computed_K": 255.64999999999998,
+          "T_published_K": 255.68,
+          "rho_computed_kg_m3": 0.7361153551639283,
+          "rho_published_kg_m3": 0.7364,
+          "T_error_pct": 0.011733416770975265,
+          "rho_error_pct": 0.038653562747380826
+        },
+        {
+          "altitude_km": 10,
+          "T_computed_K": 223.14999999999998,
+          "T_published_K": 223.25,
+          "rho_computed_kg_m3": 0.41270625299907604,
+          "rho_published_kg_m3": 0.4135,
+          "T_error_pct": 0.04479283314670671,
+          "rho_error_pct": 0.19195816225488246
+        },
+        {
+          "altitude_km": 15,
+          "T_computed_K": 216.65,
+          "T_published_K": 216.65,
+          "rho_computed_kg_m3": 0.1936736059601872,
+          "rho_published_kg_m3": 0.1948,
+          "T_error_pct": 0.0,
+          "rho_error_pct": 0.5782310265979439
+        },
+        {
+          "altitude_km": 20,
+          "T_computed_K": 216.65,
+          "T_published_K": 216.65,
+          "rho_computed_kg_m3": 0.08803480364710492,
+          "rho_published_kg_m3": 0.08891,
+          "T_error_pct": 0.0,
+          "rho_error_pct": 0.9843621110056044
+        },
+        {
+          "altitude_km": 30,
+          "T_computed_K": 226.65,
+          "T_published_K": 226.51,
+          "rho_computed_kg_m3": 0.018011928607780583,
+          "rho_published_kg_m3": 0.01841,
+          "T_error_pct": 0.061807425720725256,
+          "rho_error_pct": 2.1622563401380583
+        },
+        {
+          "altitude_km": 40,
+          "T_computed_K": 251.05,
+          "T_published_K": 250.35,
+          "rho_computed_kg_m3": 0.003851006875076774,
+          "rho_published_kg_m3": 0.003996,
+          "T_error_pct": 0.279608548032761,
+          "rho_error_pct": 3.6284565796603157
+        },
+        {
+          "altitude_km": 50,
+          "T_computed_K": 270.65,
+          "T_published_K": 270.65,
+          "rho_computed_kg_m3": 0.0009775244455727512,
+          "rho_published_kg_m3": 0.001027,
+          "T_error_pct": 0.0,
+          "rho_error_pct": 4.817483391163456
+        },
+        {
+          "altitude_km": 60,
+          "T_computed_K": 245.45,
+          "T_published_K": 247.02,
+          "rho_computed_kg_m3": 0.00028832068014943005,
+          "rho_published_kg_m3": 0.0003097,
+          "T_error_pct": 0.6355760667152545,
+          "rho_error_pct": 6.903235340836273
+        },
+        {
+          "altitude_km": 70,
+          "T_computed_K": 217.45,
+          "T_published_K": 219.59,
+          "rho_computed_kg_m3": 7.424294326570967e-05,
+          "rho_published_kg_m3": 8.283e-05,
+          "T_error_pct": 0.9745434673710163,
+          "rho_error_pct": 10.367085276216754
+        },
+        {
+          "altitude_km": 80,
+          "T_computed_K": 196.65,
+          "T_published_K": 198.64,
+          "rho_computed_kg_m3": 1.570053879079222e-05,
+          "rho_published_kg_m3": 1.846e-05,
+          "T_error_pct": 1.001812323801843,
+          "rho_error_pct": 14.948327243812457
+        }
+      ],
+      "mean_T_error_pct": 0.2736249165053893,
+      "mean_rho_error_pct": 4.056374358323516
+    },
+    "trajectory": {
+      "initial_h_km": 80.0,
+      "initial_velocity_m_s": 6500.0,
+      "initial_mach": 21.38157894736842,
+      "final_h_km": 15.230819992759647,
+      "final_velocity_m_s": 1214.7498213669364,
+      "final_mach": 4.1168247500266,
+      "total_range_km": 1099.8728298137414,
+      "n_trajectory_points": 192,
+      "max_heat_flux_W_m2": 10690783.293119706,
+      "max_dynamic_pressure_kPa": 251.34261026373574,
+      "min_altitude_km": 15.230819992759647
+    },
+    "PINN_physics_residual": {
+      "source": "USSA76 real tabulated atmosphere",
+      "altitude_range_km": [
+        15.0,
+        80.0
+      ],
+      "n_points": 200,
+      "mean_abs_residual": 5.2520912248964645e-08,
+      "max_abs_residual": 7.731716551543013e-07,
+      "rms_residual": 1.0797239656312319e-07,
+      "relative_residual_pct": 5.764905681236865
+    },
+    "NRLMSISE_status": "CCMC API timeout \u2014 USSA76 used (real)"
+  }
+}
