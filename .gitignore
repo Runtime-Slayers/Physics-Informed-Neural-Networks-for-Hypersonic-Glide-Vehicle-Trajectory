@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+local/
+
+# Environments
+.venv/
+venv/
+ENV/
+
+# Caches
+.pytest_cache/
+.coverage
+htmlcov/
+p24_cache/
+
+# Outputs
+figures_p24/
+audit.json
+solar_cycle.json
+nrlmsise_*.csv
+*.png
+*.json
