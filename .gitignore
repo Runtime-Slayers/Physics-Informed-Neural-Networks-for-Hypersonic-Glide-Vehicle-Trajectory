@@ -20,9 +20,11 @@ htmlcov/
 p24_cache/
 
 # Outputs
-figures_p24/
 audit.json
 solar_cycle.json
 nrlmsise_*.csv
 *.png
 *.json
+!figures_p24/
+!figures_p24/*.png
+!figures_p24/*.json
