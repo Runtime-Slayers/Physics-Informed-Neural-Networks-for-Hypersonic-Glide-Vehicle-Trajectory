@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Changelog"
+authors:
+  - family-names: "Boddu"
+    given-names: "Saran"
+    orcid: "https://orcid.org/0009-0006-4010-050X"
+    affiliation: "Amrita School of Artificial Intelligence, Amrita Vishwa Vidyapeetham, Coimbatore"
+  - name: "Anti"
+  - name: "SLR2 Health"
+  - name: "B. Rajendra Reddy"
+version: "0.1.0"
+date-released: 2026-12-22
+license: MIT
+repository-code: "https://github.com/Runtime-Slayers/Physics-Informed-Neural-Networks-for-Hypersonic-Glide-Vehicle-Trajectory"
+keywords:
+  - "pinn"
+  - "hypersonic glide vehicle"
+  - "trajectory estimation"
+  - "USSA76"
+  - "aerodynamic heating"

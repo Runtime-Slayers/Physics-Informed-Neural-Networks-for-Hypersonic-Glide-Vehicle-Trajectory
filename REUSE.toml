@@ -1,0 +1,10 @@
+version = 1
+SPDX-PackageName = "Physics-Informed-Neural-Networks-for-Hypersonic-Glide-Vehicle-Trajectory"
+SPDX-PackageSupplier = "Runtime-Slayers (https://github.com/Runtime-Slayers/Physics-Informed-Neural-Networks-for-Hypersonic-Glide-Vehicle-Trajectory)"
+SPDX-PackageDownloadLocation = "https://github.com/Runtime-Slayers/Physics-Informed-Neural-Networks-for-Hypersonic-Glide-Vehicle-Trajectory"
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Boddu Saran / Runtime-Slayers"
+SPDX-License-Identifier = "MIT"
